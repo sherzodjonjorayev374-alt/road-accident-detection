@@ -7,3 +7,4 @@ venv/
 runs/
 output/
 data/
+*.pth
